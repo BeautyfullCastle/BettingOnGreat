@@ -4,7 +4,12 @@
 오토배틀러의 웹 프로토타입이다. 일반 전투 10회를 거치며 보상으로 팀을 강화하고 마지막에
 보스와 싸운다.
 
-## 실행
+**[브라우저에서 바로 플레이](https://beautyfullcastle.github.io/BettingOnGreat/)**
+
+main에 push하면 테스트와 빌드를 거쳐 위 주소로 자동 배포된다
+(`.github/workflows/deploy.yml`).
+
+## 로컬 실행
 
 ```bash
 cd game && npm install && npm run dev
